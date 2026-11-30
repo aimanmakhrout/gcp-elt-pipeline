@@ -1,0 +1,15 @@
+# Secrets
+.env
+keys/
+*.json.key
+sa-key*.json
+
+# Local data (raw JSON stays local)
+data/raw/*
+!data/raw/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
